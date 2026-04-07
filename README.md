@@ -1,3 +1,35 @@
+
+<div align="right">
+  <details>
+    <summary >🌐 Language</summary>
+    <div>
+      <div align="center">
+        <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=en">English</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=zh-CN">简体中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=zh-TW">繁體中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=ja">日本語</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=ko">한국어</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=hi">हिन्दी</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=th">ไทย</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=fr">Français</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=de">Deutsch</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=es">Español</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=it">Italiano</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=ru">Русский</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=pt">Português</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=nl">Nederlands</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=pl">Polski</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=ar">العربية</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=fa">فارسی</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=tr">Türkçe</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=vi">Tiếng Việt</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=id">Bahasa Indonesia</a>
+        | <a href="https://openaitx.github.io/view.html?user=WYKwong&project=LoLTrackGuard&lang=as">অসমীয়া</
+      </div>
+    </div>
+  </details>
+</div>
+
 ## 🛡️ LoLTrackGuard: Detecting Scripted Behavior in LoL
 
 **LoLTrackGuard** is a lightweight system for detecting suspicious mouse behavior in *League of Legends* gameplay videos. It combines YOLOv8-based cursor detection with a PyTorch LSTM autoencoder to identify anomalies in cursor movement patterns — no game logs or invasive tools required.
